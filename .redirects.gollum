@@ -1,0 +1,35 @@
+---
+Data Visualization.md: Data-Visualization.md
+FAQ/Admin-FAQ-How-to-use-Metadata-sharing.md: FAQ/Admin-FAQ/Admin-FAQ-How-to-use-Metadata-sharing.md
+Registration/Registration.md: Registration/../User-Core/User-Registration.md
+Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Searching-Feature.md: Patient-and-Caregiver-Interface/../User-Core/User-Search.md
+Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Dashboards.md: Patient-and-Caregiver-Interface/../User-Core/User-Dashboards.md
+Messages/Messages.md: Messages/../User-Modules/User-Messages.md
+Visits/Visits-Module.md: Visits/../User-Modules/User-Visits.md
+Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Allergies.md: Patient-and-Caregiver-Interface/../User-Modules/User-Allergies.md
+Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Conditions.md: Patient-and-Caregiver-Interface/../User-Modules/User-Conditions.md
+Patient-and-Caregiver-Interface/Patient-and-Caregiver-Interface-Programs.md: Patient-and-Caregiver-Interface/../User-Modules/User-Programs.md
+Dev/Dev-Installation-guide.md: Dev/../Developer-Installation/Developer-Installation-Guide.md
+Release-Notes.md: Developer-Installation/Developer-Release-Notes.md
+Admin-Core/Admin-Dashboards.md: Admin-Modules/Admin-Dashboards.md
+Admin-Core/Admin-Registration.md: Admin-Modules/Admin-Registration.md
+Admin-Core/Admin-Search.md: Admin-Modules/Admin-Search.md
+User-Core/User-Dashboards.md: User-Modules/User-Dashboards.md
+User-Core/User-Registration.md: User-Modules/User-Registration.md
+User-Core/User-Search.md: User-Modules/User-Search.md
+User-Report.md: User-Modules/User-Report.md
+Flags-Overview.md: Patient-Flags-Overview.md
+Patient-Flags-Overview.md: Admin-Modules/Admin_Patient-Flags-Overview.md
+Admin-Modules/Admin_Patient-Flags-Overview.md: Admin-Modules/Admin-Patient-Flags-Overview.md
+User-Modules/user-patient-flags.md: User-Modules/user-patient-flags-overview.md
+Admin-FAQ/What to do if I can't login anymore and get a message about Captcha?.md: Admin-FAQ/Admin-FAQ-What-to-do-if-I-cant-login-anymore-and-get-a-message-about-Captcha.md
+User-Modules/user-patient-flags-overview.md: User-Modules/User-patient-flags-overview.md
+User-Modules/User-patient-flags-overview.md: User-Modules/User-Patient-Flags-Overview.md
+Developer-Installation/CfL_Governance_Board.md: Developer-Installation/Developer-Governance/CfL_Governance_Board.md
+Developer-Installation/Developer-Governance/CfL_Governance_Board.md: Developer-Governance/CfL_Governance_Board.md
+Developer-Installation/Terms-Of-Use.md: Developer-Governance/Terms-Of-Use.md
+Developer-Governance/CfL_Governance_Board.md: Developer-Governance/Governance.md
+Developer-Governance/Terms-Of-Use.md: Developer-Governance/Software-Terms-Of-Use.md
+Admin-Modules/Multiproject.md: Admin-Modules/Admin-Multiproject.md
+Patient-Header.md: Admin-Patient-Header.md
+Admin-Patient-Header.md: Admin-Modules/Admin-Patient-Header.md
